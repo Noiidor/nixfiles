@@ -106,7 +106,7 @@
     ...
   } @ inputs: let
     overlays = [
-      inputs.nix-cachyos-kernel.overlays.default
+      inputs.nix-cachyos-kernel.overlays.pinned
       inputs.eden-emulator.overlays.default
 
       (final: prev: let

@@ -424,8 +424,8 @@
     });
 
     settings = {
-      fallback = true;
-      keep-going = false;
+      fallback = false;
+      keep-going = true;
 
       http-connections = 128;
       max-substitution-jobs = 128;
@@ -438,6 +438,7 @@
         "kopuz.cachix.org-1:J2X3AnAYhKTJW5S3aCLoA1ckonQXVNZMQvhZA0YAufw="
         "ezkea.cachix.org-1:ioBmUbJTZIKsHmWWXPe1FSFbeVe+afhfgqgTSNd34eI="
         "niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g="
+        "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="
       ];
 
       cores = 6;
