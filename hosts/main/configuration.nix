@@ -228,6 +228,7 @@
   services.desktopManager.plasma6.enable = true;
 
   fonts.packages = with pkgs; [
+    cozette
     maple-mono.NF-CN
     zpix-pixel-font
     (callPackage ../../pkgs/vcr-osd-cyr-font/vcr-osd-cyr-font.nix {})

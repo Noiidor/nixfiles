@@ -61,6 +61,12 @@
       };
     };
 
+    # Bitmap Font
+    cozette = {
+      url = "github:the-moonwitch/Cozette";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # kirsch-font = {
     #   url = "https://flakehub.com/f/molarmanful/kirsch/0.6.0";
     #   inputs.nixpkgs.follows = "nixpkgs";
@@ -136,6 +142,7 @@
 
         neovim-nightly = inputs.neovim-nightly-overlay.packages.${system}.default;
         agenix = inputs.agenix.packages.${system}.default;
+        cozette = inputs.cozette.packages.${system}.default;
         zen-browser = inputs.zen-browser.packages.${system}.default;
         llmPkgs = inputs.llm-agents.packages.${system};
         freesm-launcher = inputs.freesm-launcher.packages.${system}.default;
