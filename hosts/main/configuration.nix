@@ -335,12 +335,21 @@
 
       "vm.watermark_boost_factor" = 0;
       "vm.watermark_scale_factor" = 125;
+
+      "vm.anon_min_ratio" = 30;
+      "vm.dirty_background_bytes" = 128108864;
     };
 
     extraModprobeConfig = ''
       options hid_apple fnmode=0
     '';
   };
+
+  systemd.tmpfiles.rules = [
+    "w /sys/kernel/mm/lru_gen/min_ttl_ms - - - - 1000"
+    "w /sys/kernel/mm/transparent_hugepage/shmem_enabled - - - - within_size"
+    "w /sys/kernel/mm/transparent_hugepage/khugepaged/max_ptes_none - - - - 409"
+  ];
 
   zramSwap = {
     enable = true;
