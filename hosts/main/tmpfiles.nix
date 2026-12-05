@@ -25,6 +25,8 @@ in {
           (mkLink ".config/qimgv/qimgv.conf" dotfiles.qimgv.config)
           (mkLink ".config/qimgv/theme.conf" dotfiles.qimgv.theme)
 
+          (mkLink ".config/mpv/mpv.conf" dotfiles.mpv.config)
+
           (mkLink ".config/yazi/yazi.toml" dotfiles.yazi.config)
           (mkLink ".config/yazi/keymap.toml" dotfiles.yazi.keymap)
           (mkLink ".config/yazi/theme.toml" dotfiles.yazi.theme)

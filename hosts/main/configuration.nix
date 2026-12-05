@@ -102,7 +102,7 @@
     obs-studio
 
     # Gaming
-    (bottles.override {removeWarningPopup = true;})
+    (unstable.bottles.override {removeWarningPopup = true;})
     freesm-launcher
 
     # Development
