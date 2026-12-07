@@ -353,7 +353,7 @@
 
   zramSwap = {
     enable = true;
-    algorithm = "zstd";
+    algorithm = "lz4kdr";
     memoryPercent = 100;
   };
 
