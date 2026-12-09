@@ -45,9 +45,7 @@
     gparted
     ntfs3g
     testdisk
-    adbfs-rootless
     android-tools
-    simple-mtpfs
     qdiskinfo # Disk health GUI
 
     # Network

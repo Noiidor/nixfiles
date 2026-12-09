@@ -2,12 +2,12 @@
   description = "System flake";
 
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-26.05";
+    nixpkgs.url = "nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
     nixpkgs-multiverse.url = "github:fzakaria/nixpkgs-multiverse";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
     };
 
     home-manager-unstable = {
@@ -15,7 +15,7 @@
     };
 
     nix-darwin = {
-      url = "github:nix-darwin/nix-darwin/nix-darwin-26.05";
+      url = "github:nix-darwin/nix-darwin/nix-darwin-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -26,21 +26,13 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    hyprpanel = {
-      url = "github:Jas-SinghFSU/HyprPanel";
-      inputs = {
-        home-manager.follows = "home-manager";
-        nixpkgs.follows = "nixpkgs";
-      };
-    };
-
     stylix = {
-      url = "github:nix-community/stylix/release-25.11";
+      url = "github:nix-community/stylix/release-26.11";
       # inputs.nixpkgs.follows = "nixpkgs";
     };
 
     aagl = {
-      url = "github:ezKEa/aagl-gtk-on-nix/release-26.05";
+      url = "github:ezKEa/aagl-gtk-on-nix/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -59,12 +51,6 @@
         nixpkgs.follows = "nixpkgs-unstable";
         home-manager.follows = "home-manager-unstable";
       };
-    };
-
-    # Bitmap Font
-    cozette = {
-      url = "github:the-moonwitch/Cozette";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     # kirsch-font = {
@@ -142,11 +128,9 @@
 
         neovim-nightly = inputs.neovim-nightly-overlay.packages.${system}.default;
         agenix = inputs.agenix.packages.${system}.default;
-        cozette = inputs.cozette.packages.${system}.default;
         zen-browser = inputs.zen-browser.packages.${system}.default;
         llmPkgs = inputs.llm-agents.packages.${system};
         freesm-launcher = inputs.freesm-launcher.packages.${system}.default;
-        kopuz = inputs.kopuz.packages.${system}.default;
         aaglPkgs = inputs.aagl.packages.${system};
         hermes-agent = inputs.hermes.packages.${system}.default;
         spicePkgs = inputs.spicetify-nix.legacyPackages.${system};
