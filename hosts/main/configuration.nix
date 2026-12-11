@@ -87,6 +87,7 @@
     unstable.spotify
     unstable.tauon
     obs-studio
+    kicad-small
 
     # Gaming
     (unstable.bottles.override {removeWarningPopup = true;})
