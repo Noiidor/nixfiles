@@ -88,6 +88,7 @@
     unstable.tauon
     obs-studio
     kicad-small
+    (callPackage ../../pkgs/konnect-eda.nix {})
 
     # Gaming
     (unstable.bottles.override {removeWarningPopup = true;})

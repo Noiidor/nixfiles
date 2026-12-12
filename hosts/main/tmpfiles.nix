@@ -18,7 +18,7 @@
 in {
   systemd.user.tmpfiles.users =
     [
-      (mkHome "noi"
+      (mkHome "noi" (
         [
           (mkLink ".config/foot/foot.ini" dotfiles.foot.config)
 
@@ -42,9 +42,12 @@ in {
           # (mkLink ".config/task/taskrc" dotfiles.taskwarrior.config)
 
           (mkLink ".config/opencode/opencode.json" dotfiles.opencode.config)
+          (mkLink ".codex/kicad.config.toml" dotfiles.codex.kicad)
 
           (mkLink ".config/nvim/init.lua" dotfiles.neovim.config)
-        ])
+        ]
+        ++ dotfiles.konnect.links mkLink
+      ))
     ]
     |> lib.mergeAttrsList;
 }
