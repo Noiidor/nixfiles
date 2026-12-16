@@ -69,10 +69,7 @@
 
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
 
-    niko-kernel = {
-      url = "github:NikoMalik/nix-niko-kernel/main";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
+    niko-kernel.url = "github:NikoMalik/nix-niko-kernel/main";
 
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
 

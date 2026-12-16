@@ -286,11 +286,13 @@
     kernelPackages = let
       niko = inputs.niko-kernel;
       kernel = niko.packages.x86_64-linux.default.override (old: {
-        stdenv = pkgs.unstable.ccacheStdenv.override {
+        stdenv = niko.inputs.nixpkgs.legacyPackages.x86_64-linux.ccacheStdenv.override {
           inherit (old) stdenv;
           extraConfig = ''
             export CCACHE_DIR=${lib.escapeShellArg config.programs.ccache.cacheDir}
             export CCACHE_UMASK=007
+            export CCACHE_SLOPPINESS=random_seed
+            export CCACHE_MAXSIZE=30G
             if [ ! -d "$CCACHE_DIR" ]; then
               export CCACHE_DIR="$TMPDIR/ccache"
               export CCACHE_DISABLE=1
